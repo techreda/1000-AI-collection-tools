@@ -1017,6 +1017,7 @@ powered by ada. | supporting better health outcomes and clinical excellence with
 | [Revive](http://letsrevive.app) | Revive - Envision Business Ideas With AI. | . | :grey_question: |
 | [Revspot](http://www.revspot.co) | Revspot AI - A New Way of Writing. | . | :grey_question: |
 | [Rewind](http://www.rewind.ai) | Rewind. | . | :grey_question: |
+| [ReMynd](https://remyndai.com) | ReMynd. | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. | :grey_question: |
 | [Rick and Mortify](http://rickandmortify.com) | Rick and Mortify. | . | :grey_question: |
 | [Riku](http://riku.ai) | Riku.Ai - Build No-Code Prompts & Datasets for AI Models. | . | :grey_question: |
 | [Roamr](http://www.letsroam.app) | Roamr - Your Dream Vacation in Seconds. | . | :grey_question: |
